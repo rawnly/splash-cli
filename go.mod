@@ -1,8 +1,6 @@
 module github.com/rawnly/splash-cli
 
-go 1.24.0
-
-toolchain go1.24.1
+go 1.25.0
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
@@ -23,7 +21,7 @@ require (
 	github.com/spf13/viper v1.18.2
 	github.com/voxelite-ai/env v0.0.1
 	github.com/zalando/go-keyring v0.2.6
-	golang.org/x/mod v0.33.0
+	golang.org/x/mod v0.37.0
 )
 
 require (
@@ -50,7 +48,7 @@ require (
 	golang.org/x/exp v0.0.0-20231226003508-02704c960a9b // indirect
 	golang.org/x/sys v0.33.0 // indirect
 	golang.org/x/term v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
